@@ -60,6 +60,9 @@ Great job reading to the end! See the rest below: Hobbies & Other <br>
 thanks for visiting my little corner of the universe! ♡
 </p>
 
+<img src="ไม่มีชื่อ 63_20261227003410.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003242.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003746.png" width="210">
 
 </p>
 
