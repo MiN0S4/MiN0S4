@@ -118,3 +118,27 @@ INTERACTIONS<br>
 </table>
 
 </div>
+
+
+<details>
+<summary>⚠️A FEW BOUNDARIES!</summary>
+
+Please don't make fun of me or mock me<br>
+No inappropriate skins or suggestive characters near me, please<br>
+Don't spam me with messages or repeatedly demand my attention<br>
+Please respect my personal space and boundaries<br>
+No unnecessary drama, arguments, or harassment<br>
+If I don't respond, I might be AFK, busy, or simply unsure what to say<br>
+</details>
+<br>
+
+<details>
+<summary>EXTRA NOTES</summary>
+
+Please don't make fun of me or mock me<br>
+No inappropriate skins or suggestive characters near me, please<br>
+Don't spam me with messages or repeatedly demand my attention<br>
+Please respect my personal space and boundaries<br>
+No unnecessary drama, arguments, or harassment<br>
+If I don't respond, I might be AFK, busy, or simply unsure what to say<br>
+</details>
