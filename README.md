@@ -76,18 +76,20 @@ thanks for visiting my little corner of the universe! ♡
 </td>
 <td>
 <br>
-hii im <strong>nos</strong>!ㅤ🧁ㅤthaiㅤ🇹🇭<br>
-from thailandㅤ⑅ㅤ17yo<br>
-pony town playerㅤ♡<br>
-c+h is always welcome!<br>
-super friendly, but quite shy at first<br>
-my english typing is a little slow..ㅤ(˃ᆺ˂)<br>
-feel free to whisper me anytime!<br>
-i might seem a little shy or awkward at first,<br>
-but im really friendly once you get to know me! ♡<br>
+<h2>
+<span style="color:#7CFC00;">🌮 A LITTLE NOTE ABOUT ME!</span>
+</h2>
+I’m usually online in Pony Town<br>
+so feel free to come up and say hi anytime!<br>
+I only speak Thai and English, so please understand<br>
+if I can't reply to messages in other languages<br>
+Sorry in advance!<br>
+I might type pretty slowly, <br>
+so please be patient with me. I'm not ignoring you! ♡<br>
+<br>
 <br>
 ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
-<strong> nice to meet you!</strong><br>
+<strong> yayyyyyy!</strong><br>
 </td>
 </tr>
 </table>
@@ -99,15 +101,15 @@ but im really friendly once you get to know me! ♡<br>
 <table>
 <tr>
 <td>
-.‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>you are my little universe.</strong><br>
+.‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>Please read the "Mysterious Things" before approaching me! 🫘</strong><br>
 ￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
-i tend to be gentle and easygoing,<br>
-but i'll always stand up for those i care about.<br>
-i adore cats, cute things, and anything green!<br>
-i can be a little silly or awkward sometimes,<br>
-and i absolutely love creative things.<br>
-i may seem quiet at first, but don't hesitate<br>
-to come say hi!ㅤ🧁ㅤi don't bite!<br>
+INTERACTIONS<br>
+
+- Feel free to hide behind me or sit next to me!<br>
+- I absolutely love hugs, so feel free to hug my pony character!<br>
+- You're welcome to cuddle, boop, or simply hang around with me.<br>
+- Don't be shy! I'm happy to meet new people.<br>
+- Feel free to join my conversations, as long as you're respectful!♡<br>
 </td>
 <td>
 <img src="a8547cb9e3b0fc00b5b7fa216d7f6730.jpg" width="320">
