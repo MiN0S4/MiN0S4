@@ -10,7 +10,7 @@
 <table>
 <tr>
 <td>
-<img src="e503a18e46f6b8e03db7afc0b5950084 (1).jpg" width="350">
+<img src="ไม่มีชื่อ 64_20261228152315.png" width="350">
 </td>
 <td>
 <br>
@@ -48,7 +48,7 @@ i may seem quiet at first, but don't hesitate<br>
 to come say hi!ㅤ🧁ㅤi don't bite!<br>
 </td>
 <td>
-<img src="a8547cb9e3b0fc00b5b7fa216d7f6730.jpg" width="320">
+<img src="Bamfs.jpeg" width="320">
 </td>
 </tr>
 </table>
