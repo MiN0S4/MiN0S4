@@ -133,12 +133,14 @@ If I don't respond, I might be AFK, busy, or simply unsure what to say<br>
 <br>
 
 <details>
-<summary>EXTRA NOTES</summary>
+<summary>EXTRA NOTES 📑</summary>
 
-Please don't make fun of me or mock me<br>
-No inappropriate skins or suggestive characters near me, please<br>
-Don't spam me with messages or repeatedly demand my attention<br>
-Please respect my personal space and boundaries<br>
-No unnecessary drama, arguments, or harassment<br>
-If I don't respond, I might be AFK, busy, or simply unsure what to say<br>
+I'm a little shy sometimes, so please don't take it personally!<br>
+I may not always know how to start a conversation<br>
+I appreciate kindness, patience, and friendly interactions<br>
+Please be respectful to me and everyone around us<br>
+AFK Friendly: If I'm standing still, I might be AFK!<br>
+No Forced Interaction: No need to force a conversation if either of us isn't comfortable<br>
+C+H Friendly: Cuddles and hiding behind me are always welcome! Feel free to sit with me!<br>
+Whisper Friendly: Feel free to whisper me! But don't be surprised if I take a while to reply<br>
 </details>
