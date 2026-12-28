@@ -14,7 +14,7 @@
 </td>
 <td>
 <br>
-hii im <strong>nos</strong>!ㅤ🧁ㅤthaiㅤ🇹🇭<br>
+hii im <strong>nos</strong>!ㅤ(นอส) 🧁ㅤthaiㅤ🇹🇭<br>
 from thailandㅤ⑅ㅤ17yo<br>
 pony town playerㅤ♡<br>
 c+h is always welcome!<br>
@@ -112,7 +112,7 @@ INTERACTIONS<br>
 - Feel free to join my conversations, as long as you're respectful!♡<br>
 </td>
 <td>
-<img src="a8547cb9e3b0fc00b5b7fa216d7f6730.jpg" width="320">
+<img src="Kurt Wagner [ Nightcrawler ].jpeg" width="320">
 </td>
 </tr>
 </table>
