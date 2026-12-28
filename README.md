@@ -1,1 +1,115 @@
 # README.md
+  leave a msg!　🍋‍🟩
+  <a href="#">guestbook</a>　
+  <a href="#">@MiN0S4</a>'sㅤ&ㅤonly Nos!
+</p>
+
+<div align="center">
+<div class="center-table">
+
+<table>
+<tr>
+<td>
+<img src="e503a18e46f6b8e03db7afc0b5950084 (1).jpg" width="350">
+</td>
+<td>
+<br>
+hii im <strong>nos</strong>!ㅤ🧁ㅤthaiㅤ🇹🇭<br>
+from thailandㅤ⑅ㅤ17yo<br>
+pony town playerㅤ♡<br>
+c+h is always welcome!<br>
+super friendly, but quite shy at first<br>
+my english typing is a little slow..ㅤ(˃ᆺ˂)<br>
+feel free to whisper me anytime!<br>
+i might seem a little shy or awkward at first,<br>
+but im really friendly once you get to know me! ♡<br>
+<br>
+￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
+<strong> nice to meet you!</strong><br>
+</td>
+</tr>
+</table>
+
+<img src="ไม่มีชื่อ 63_20261227003410.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003242.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003746.png" width="210">
+
+<table>
+<tr>
+<td>
+.‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>you are my little universe.</strong><br>
+￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
+i tend to be gentle and easygoing,<br>
+but i'll always stand up for those i care about.<br>
+i adore cats, cute things, and anything green!<br>
+i can be a little silly or awkward sometimes,<br>
+and i absolutely love creative things.<br>
+i may seem quiet at first, but don't hesitate<br>
+to come say hi!ㅤ🧁ㅤi don't bite!<br>
+</td>
+<td>
+<img src="a8547cb9e3b0fc00b5b7fa216d7f6730.jpg" width="320">
+</td>
+</tr>
+</table>
+
+</div>
+
+<p align="center">
+Great job reading to the end! See the rest below: Hobbies & Other <br>
+thanks for visiting my little corner of the universe! ♡
+</p>
+
+
+</p>
+
+<div align="center">
+<div class="center-table">
+
+<table>
+<tr>
+<td>
+<img src="e503a18e46f6b8e03db7afc0b5950084 (1).jpg" width="350">
+</td>
+<td>
+<br>
+hii im <strong>nos</strong>!ㅤ🧁ㅤthaiㅤ🇹🇭<br>
+from thailandㅤ⑅ㅤ17yo<br>
+pony town playerㅤ♡<br>
+c+h is always welcome!<br>
+super friendly, but quite shy at first<br>
+my english typing is a little slow..ㅤ(˃ᆺ˂)<br>
+feel free to whisper me anytime!<br>
+i might seem a little shy or awkward at first,<br>
+but im really friendly once you get to know me! ♡<br>
+<br>
+￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
+<strong> nice to meet you!</strong><br>
+</td>
+</tr>
+</table>
+
+<img src="ไม่มีชื่อ 63_20261227003410.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003242.png" width="210">
+<img src="ไม่มีชื่อ 63_20261227003746.png" width="210">
+
+<table>
+<tr>
+<td>
+.‎ ‎ ㅤ. ۫　  . 　·　ㅤ<strong>you are my little universe.</strong><br>
+￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣<br>
+i tend to be gentle and easygoing,<br>
+but i'll always stand up for those i care about.<br>
+i adore cats, cute things, and anything green!<br>
+i can be a little silly or awkward sometimes,<br>
+and i absolutely love creative things.<br>
+i may seem quiet at first, but don't hesitate<br>
+to come say hi!ㅤ🧁ㅤi don't bite!<br>
+</td>
+<td>
+<img src="a8547cb9e3b0fc00b5b7fa216d7f6730.jpg" width="320">
+</td>
+</tr>
+</table>
+
+</div>
