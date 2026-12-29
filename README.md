@@ -152,3 +152,11 @@ Whisper Friendly: Feel free to whisper me! But don't be surprised if I take a wh
 TG/ТГК: https://t.me/zvezdny_archive<br>
 IG: https://www.instagram.com/ch.14w?avpt=MTZyczIzM2c5MWN5OQ==<br>
 </details>
+<br>
+
+<br>
+<p align="center">
+  <img src="ชื่อไฟล์รูปที่1.gif" width="99" height="56" />
+  <img src="ชื่อไฟล์รูปที่2.gif" width="99" height="56" />
+  <img src="https://ลิงก์รูปภาพจากเว็บอื่น.gif" width="99" height="56" />
+</p>
