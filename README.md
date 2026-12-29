@@ -77,7 +77,7 @@ thanks for visiting my little corner of the universe! ♡
 <td>
 <br>
 <h2>
-<span style="color:#7CFC00;">🌮 A LITTLE NOTE ABOUT ME!</span>
+<span style="color:Light green">🌮 A LITTLE NOTE ABOUT ME!</span>
 </h2>
 I’m usually online in Pony Town<br>
 so feel free to come up and say hi anytime!<br>
