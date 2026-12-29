@@ -1,7 +1,5 @@
 # README.md
-  leave a msg!　🍋‍🟩
-  <a href="#">guestbook</a>　
-  <a href="#">@MiN0S4</a>'sㅤ&ㅤonly Nos!
+  🍋‍🟩
 </p>
 
 <div align="center">
