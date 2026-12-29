@@ -147,7 +147,7 @@ Whisper Friendly: Feel free to whisper me! But don't be surprised if I take a wh
 
 
 <details>
-<summary>ART PORTFOLIO / ONLINE PORTFOLIO 🌈</summary>
+<summary>[LINK]ART PORTFOLIO / ONLINE PORTFOLIO 🌈</summary>
 
 TG/ТГК: https://t.me/zvezdny_archive<br>
 IG: https://www.instagram.com/ch.14w?avpt=MTZyczIzM2c5MWN5OQ==<br>
