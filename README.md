@@ -144,3 +144,10 @@ No Forced Interaction: No need to force a conversation if either of us isn't com
 C+H Friendly: Cuddles and hiding behind me are always welcome! Feel free to sit with me!<br>
 Whisper Friendly: Feel free to whisper me! But don't be surprised if I take a while to reply<br>
 </details>
+
+
+<details>
+<summary>ART PORTFOLIO / ONLINE PORTFOLIO 🌈</summary>
+
+
+</details>
