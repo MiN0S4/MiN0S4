@@ -173,6 +173,6 @@ IG: https://www.instagram.com/ch.14w?avpt=MTZyczIzM2c5MWN5OQ==<br>
   <img src="dbm68tq-2eefc5bc-8e94-4fd8-ae8f-b0204b8f6e03.png" width="99" height="56" />
   <img src="dcfisof-a781de20-1eef-4408-9897-f8584eafa97c.gif" width="99" height="56" />
   <img src="dkob5dj-b0977bc6-f6f4-4d01-a74c-ab7826d4db14.gif" width="99" height="56" />
-  <img src="_ (1).gif" width="99" height="56" />
+  <img src="d1t4xdk-fdc849dd-65c3-4d85-9d8c-fc01b6319939.gif" width="99" height="56" />
 </p>
 </details>
